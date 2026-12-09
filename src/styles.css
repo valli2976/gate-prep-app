@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Source Sans 3", "Segoe UI", sans-serif;
+  --font-display: "Fraunces", Georgia, serif;
+  --color-bg: #f4efe6;
+  --color-surface: #fffdf8;
+  --color-surface-2: #efe8db;
+  --color-fg: #1c1915;
+  --color-muted: #6b645a;
+  --color-line: #e2d8c8;
+  --color-primary: #8a5a12;
+  --color-primary-fg: #fff8ee;
+  --color-sage: #2f6f5e;
+  --color-sage-fg: #f3faf7;
+  --color-warn: #a15c12;
+  --color-ink: #12151a;
+  --radius-card: 1rem;
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+  html.dark {
+    color-scheme: dark;
+    --color-bg: #12151a;
+    --color-surface: #1c2129;
+    --color-surface-2: #262d38;
+    --color-fg: #ece7dc;
+    --color-muted: #a39b90;
+    --color-line: #343c48;
+    --color-primary: #e0b15a;
+    --color-primary-fg: #1c1508;
+    --color-sage: #6fbfa8;
+    --color-sage-fg: #0e1c18;
+    --color-warn: #f0b06a;
+    --color-ink: #ece7dc;
+  }
+  html,
+  body {
+    background: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+    min-height: 100%;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+@utility font-display {
+  font-family: var(--font-display);
+}
