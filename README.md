@@ -39,7 +39,7 @@ You need [Node.js](https://nodejs.org) 22 or newer.
 git clone https://github.com/valli2976/gate-prep-app.git
 cd gate-prep-app
 npm install
-npx vite dev --port 8080
+npm run dev
 ```
 
 Then open http://localhost:8080.
